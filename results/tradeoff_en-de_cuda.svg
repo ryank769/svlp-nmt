@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="55" y="58" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#182230">Translation quality vs. pruning strategy</text>
+<text x="55" y="92" font-family="Arial,sans-serif" font-size="17" fill="#596579">English → German · WMT14 test set · recorded GPU run</text>
+<line x1="330" y1="122" x2="330" y2="568" stroke="#e7ebf0"/>
+<text x="330" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">0</text>
+<line x1="455" y1="122" x2="455" y2="568" stroke="#e7ebf0"/>
+<text x="455" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">5</text>
+<line x1="580" y1="122" x2="580" y2="568" stroke="#e7ebf0"/>
+<text x="580" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">10</text>
+<line x1="705" y1="122" x2="705" y2="568" stroke="#e7ebf0"/>
+<text x="705" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">15</text>
+<line x1="830" y1="122" x2="830" y2="568" stroke="#e7ebf0"/>
+<text x="830" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">20</text>
+<line x1="955" y1="122" x2="955" y2="568" stroke="#e7ebf0"/>
+<text x="955" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">25</text>
+<line x1="1080" y1="122" x2="1080" y2="568" stroke="#e7ebf0"/>
+<text x="1080" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">30</text>
+<text x="312" y="154" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Full vocabulary</text>
+<rect x="330" y="130" width="681.8" height="30" rx="6" fill="#64748b"/>
+<text x="1023.75" y="152" font-family="Arial" font-size="16" font-weight="700" fill="#253044">27.27</text>
+<text x="312" y="210" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Frequency · 1k</text>
+<rect x="330" y="186" width="136.8" height="30" rx="6" fill="#94a3b8"/>
+<text x="478.75" y="208" font-family="Arial" font-size="16" font-weight="700" fill="#253044">5.47</text>
+<text x="312" y="266" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Frequency · 3k</text>
+<rect x="330" y="242" width="280.8" height="30" rx="6" fill="#94a3b8"/>
+<text x="622.75" y="264" font-family="Arial" font-size="16" font-weight="700" fill="#253044">11.23</text>
+<text x="312" y="322" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Lexicon + freq · 500</text>
+<rect x="330" y="298" width="505.8" height="30" rx="6" fill="#0f766e"/>
+<text x="847.75" y="320" font-family="Arial" font-size="16" font-weight="700" fill="#253044">20.23</text>
+<text x="312" y="378" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Lexicon + freq · 2k</text>
+<rect x="330" y="354" width="570.0" height="30" rx="6" fill="#0f766e"/>
+<text x="912" y="376" font-family="Arial" font-size="16" font-weight="700" fill="#253044">22.80</text>
+<text x="312" y="434" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">LSH expand + freq · 500</text>
+<rect x="330" y="410" width="496.8" height="30" rx="6" fill="#2563eb"/>
+<text x="838.75" y="432" font-family="Arial" font-size="16" font-weight="700" fill="#253044">19.87</text>
+<text x="312" y="490" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">LSH expand + freq · 2k</text>
+<rect x="330" y="466" width="557.3" height="30" rx="6" fill="#2563eb"/>
+<text x="899.25" y="488" font-family="Arial" font-size="16" font-weight="700" fill="#253044">22.29</text>
+<text x="312" y="546" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Exact kNN expand + freq · 500</text>
+<rect x="330" y="522" width="519.8" height="30" rx="6" fill="#d97706"/>
+<text x="861.75" y="544" font-family="Arial" font-size="16" font-weight="700" fill="#253044">20.79</text>
+<text x="705" y="622" text-anchor="middle" font-family="Arial" font-size="15" fill="#475467">BLEU score · higher is better</text>
+</svg>
