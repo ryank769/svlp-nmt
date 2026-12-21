@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="55" y="58" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#182230">COMET scores across pruning strategies</text>
+<text x="55" y="92" font-family="Arial,sans-serif" font-size="17" fill="#596579">Learned evaluation metric · English → German · higher is better</text>
+<line x1="330" y1="122" x2="330" y2="568" stroke="#e7ebf0"/>
+<text x="330" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">0</text>
+<line x1="480" y1="122" x2="480" y2="568" stroke="#e7ebf0"/>
+<text x="480" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">0.2</text>
+<line x1="630" y1="122" x2="630" y2="568" stroke="#e7ebf0"/>
+<text x="630" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">0.4</text>
+<line x1="780" y1="122" x2="780" y2="568" stroke="#e7ebf0"/>
+<text x="780" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">0.6</text>
+<line x1="930" y1="122" x2="930" y2="568" stroke="#e7ebf0"/>
+<text x="930" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">0.8</text>
+<line x1="1080" y1="122" x2="1080" y2="568" stroke="#e7ebf0"/>
+<text x="1080" y="598" text-anchor="middle" font-family="Arial" font-size="14" fill="#667085">1</text>
+<text x="312" y="154" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Full vocabulary</text>
+<rect x="330" y="130" width="631.6" height="30" rx="6" fill="#64748b"/>
+<text x="973.65" y="152" font-family="Arial" font-size="16" font-weight="700" fill="#253044">0.84</text>
+<text x="312" y="210" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Frequency · 1k</text>
+<rect x="330" y="186" width="290.3" height="30" rx="6" fill="#94a3b8"/>
+<text x="632.25" y="208" font-family="Arial" font-size="16" font-weight="700" fill="#253044">0.39</text>
+<text x="312" y="266" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Frequency · 3k</text>
+<rect x="330" y="242" width="466.1" height="30" rx="6" fill="#94a3b8"/>
+<text x="808.125" y="264" font-family="Arial" font-size="16" font-weight="700" fill="#253044">0.62</text>
+<text x="312" y="322" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Lexicon + freq · 500</text>
+<rect x="330" y="298" width="545.4" height="30" rx="6" fill="#0f766e"/>
+<text x="887.4" y="320" font-family="Arial" font-size="16" font-weight="700" fill="#253044">0.73</text>
+<text x="312" y="378" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Lexicon + freq · 2k</text>
+<rect x="330" y="354" width="591.1" height="30" rx="6" fill="#0f766e"/>
+<text x="933.15" y="376" font-family="Arial" font-size="16" font-weight="700" fill="#253044">0.79</text>
+<text x="312" y="434" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">LSH expand + freq · 500</text>
+<rect x="330" y="410" width="548.7" height="30" rx="6" fill="#2563eb"/>
+<text x="890.7" y="432" font-family="Arial" font-size="16" font-weight="700" fill="#253044">0.73</text>
+<text x="312" y="490" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">LSH expand + freq · 2k</text>
+<rect x="330" y="466" width="588.4" height="30" rx="6" fill="#2563eb"/>
+<text x="930.4499999999999" y="488" font-family="Arial" font-size="16" font-weight="700" fill="#253044">0.78</text>
+<text x="312" y="546" text-anchor="end" font-family="Arial" font-size="16" fill="#253044">Exact kNN expand + freq · 500</text>
+<rect x="330" y="522" width="554.0" height="30" rx="6" fill="#d97706"/>
+<text x="896.025" y="544" font-family="Arial" font-size="16" font-weight="700" fill="#253044">0.74</text>
+<text x="705" y="622" text-anchor="middle" font-family="Arial" font-size="15" fill="#475467">COMET score · higher is better</text>
+</svg>
