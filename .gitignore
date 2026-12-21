@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Regenerable experiment artifacts
+results/*cache*.json
+results/lexicon_*.pkl
+results/hyps_*.json
+results/comet_sentences_*.csv
+
+# Local archives
+*.zip
+.DS_Store

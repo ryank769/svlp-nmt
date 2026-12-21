@@ -1,0 +1,17 @@
+torch
+transformers>=4.40,<5
+sentencepiece
+sacremoses
+datasets
+sacrebleu
+numpy
+scipy
+pandas
+plotlib
+tqdm
+# what COMET needs
+entmax>=1.1,<2
+jsonargparse==3.13.1
+pytorch-lightning>=2,<3
+torchmetrics>=0.10.2,<0.11
+setuptools<81
