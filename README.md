@@ -27,11 +27,11 @@ Throughput is measured sentences/second divided by the full-vocabulary baseline.
 
 ### BLEU / vocabulary / throughput trade-off
 
-![BLEU quality versus candidate vocabulary size and throughput](results/tradeoff_en-de_cuda.png)
+![BLEU quality versus candidate vocabulary size and throughput](results/tradeoff_en-de_cuda.svg)
 
 ### COMET trade-off
 
-![COMET quality trade-off plot](results/tradeoff_comet_en-de_cuda.png)
+![COMET quality trade-off plot](results/tradeoff_comet_en-de_cuda.svg)
 
 ---
 
